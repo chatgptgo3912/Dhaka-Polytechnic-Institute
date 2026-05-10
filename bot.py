@@ -86,7 +86,7 @@ async def process_roll(update_or_query, data_list):
         phone = data["Mobile"]
         whatsapp_phone = "880" + phone[1:] if phone.startswith("0") else phone
         
-        final_text += f"📄 Result {i}\n<pre>\nTransaction ID: {data['Transaction ID']}\nInstitute     : {data['Institute']}\nName          : {data['Name']}\nRoll          : {data['Roll']}\nTech          : {data['Tech']}\nSemester      : {data['Semester']}\nMobile        : {data['Mobile']}\nSession       : {data['Session']}\nAmount(BDT)   : {data['Amount(BDT)']}\nDate          : {data['Date']}\n</pre>\n\n"
+        final_text += f"🎯 Result {i}\n<pre>\n🆔 Transaction ID: {data['Transaction ID']}\n🏫 Institute     : {data['Institute']}\n👤 Name          : {data['Name']}\n🔢 Roll          : {data['Roll']}\n🔬 Tech          : {data['Tech']}\n📝 Semester      : {data['Semester']}\n📳 Mobile        : {data['Mobile']}\n📆 Session       : {data['Session']}\n💰 Amount(BDT)   : {data['Amount(BDT)']}\n🗓️ Date          : {data['Date']}\n</pre>\n\n"
         
         if whatsapp_phone not in unique_phones:
             unique_phones.append(whatsapp_phone)
