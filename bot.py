@@ -31,7 +31,7 @@ def keep_alive():
     t.start()
 
 # ----------- 2. CONFIGURATION -----------
-BOT_TOKEN = "8780646834:AAEN-D9caD1KsmxjpZ079VEzw0PF6AT3isA" # এখানে আপনার টোকেন বসান
+BOT_TOKEN = "8780646834:AAHSEUDMdptrnOFATePo4v8w-PGoetC_POc" # এখানে আপনার টোকেন বসান
 
 headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
